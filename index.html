@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ingresar · StockFácil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="login" data-page="login">
+<div class="login-caja">
+  <div class="login-logo">STOCK<span class="sep">|</span>FÁCIL</div>
+
+  <div class="pestanas" role="tablist" aria-label="Acceso a StockFácil">
+    <button class="pestana" type="button" role="tab" id="tab-registro" aria-controls="registro" aria-selected="false" tabindex="-1">
+      Registrarme
+    </button>
+    <button class="pestana" type="button" role="tab" id="tab-login" aria-controls="login" aria-selected="true">
+      Iniciar sesión
+    </button>
+  </div>
+
+  <form id="registro" role="tabpanel" aria-labelledby="tab-registro" hidden>
+    <p class="login-sub">Crea tu cuenta para empezar a administrar tu inventario. Solo lo haces una vez.</p>
+    <label for="r-usuario">Nombre de usuario</label>
+    <input id="r-usuario" type="text" autocomplete="username" required>
+    <label for="r-clave">Contraseña</label>
+    <input id="r-clave" type="password" autocomplete="new-password" required>
+    <label for="r-clave2">Repetir contraseña</label>
+    <input id="r-clave2" type="password" autocomplete="new-password" required>
+    <p class="error-texto" id="r-error" role="alert"></p>
+    <button class="btn btn-primario btn-ancho" type="submit">Registrarme</button>
+  </form>
+
+  <form id="login" role="tabpanel" aria-labelledby="tab-login">
+    <p class="ok-texto" id="aviso" role="status"></p>
+    <label for="usuario">Nombre de usuario</label>
+    <input id="usuario" type="text" autocomplete="username" required>
+    <label for="clave">Contraseña</label>
+    <input id="clave" type="password" autocomplete="current-password" required>
+    <p class="error-texto" id="error" role="alert"></p>
+    <button class="btn btn-primario btn-ancho" type="submit">Ingresar</button>
+  </form>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

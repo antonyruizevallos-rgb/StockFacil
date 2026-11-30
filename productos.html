@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Productos · StockFácil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="productos">
+<div class="app">
+<aside class="sidebar">
+<a class="logo" href="panel.html"><span class="logo-mark">▲</span>STOCK<span class="sep">|</span>FÁCIL</a>
+<nav>
+<a href="panel.html">Panel</a>
+<a href="productos.html" class="activo" aria-current="page">Productos</a>
+<a href="entradas.html">Entradas</a>
+<a href="salidas.html">Salidas</a>
+<a href="historial.html">Historial</a>
+</nav>
+<div class="usuario"><strong>Usuario</strong><a href="index.html">Cerrar sesión</a></div>
+</aside>
+<main class="main">
+<div class="barra">
+  <h1>Productos</h1>
+  <button class="btn btn-primario" type="button" id="nuevo">+ Agregar producto</button>
+</div>
+<div class="filtros">
+  <input type="search" id="buscar" placeholder="Buscar por nombre" aria-label="Buscar por nombre">
+  <select id="categoria" aria-label="Categoría"></select>
+</div>
+<section class="caja">
+  <div class="tabla-wrap"><table class="tabla">
+    <thead><tr><th>Nombre</th><th>Categoría</th><th>Precio</th><th>Stock</th><th>Mínimo</th><th>Acciones</th></tr></thead>
+    <tbody id="lista"></tbody>
+  </table></div>
+</section>
+<dialog id="dlg">
+  <form id="fprod">
+    <h2 id="dlg-titulo">Agregar producto</h2>
+    <input type="hidden" id="f-id">
+    <label for="f-nombre">Nombre</label><input id="f-nombre" required>
+    <label for="f-categoria">Categoría</label><input id="f-categoria" required>
+    <label for="f-precio">Precio (S/)</label><input id="f-precio" type="number" min="0" step="0.01" required>
+    <label for="f-stock">Stock</label><input id="f-stock" type="number" min="0" step="1" value="0" required>
+    <label for="f-minimo">Stock mínimo</label><input id="f-minimo" type="number" min="0" step="1" value="0" required>
+    <p class="error-texto" id="f-error" role="alert"></p>
+    <div class="acciones">
+      <button class="btn btn-primario" type="submit">Guardar</button>
+      <button class="btn" type="button" id="cancelar">Cancelar</button>
+    </div>
+  </form>
+</dialog>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

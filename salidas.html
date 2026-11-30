@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Registrar salida · StockFácil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="salidas">
+<div class="app">
+<aside class="sidebar">
+<a class="logo" href="panel.html"><span class="logo-mark">▲</span>STOCK<span class="sep">|</span>FÁCIL</a>
+<nav>
+<a href="panel.html">Panel</a>
+<a href="productos.html">Productos</a>
+<a href="entradas.html">Entradas</a>
+<a href="salidas.html" class="activo" aria-current="page">Salidas</a>
+<a href="historial.html">Historial</a>
+</nav>
+<div class="usuario"><strong>Usuario</strong><a href="index.html">Cerrar sesión</a></div>
+</aside>
+<main class="main">
+<h1>Registrar salida</h1>
+<form class="caja" id="fsalida" style="max-width:480px">
+  <div class="estado-cab" id="estado"><span id="estado-texto">Estado: listo para registrar</span><span class="badge gris" id="estado-badge">Pendiente</span></div>
+  <label for="producto">Producto</label>
+  <select id="producto"></select>
+  <label for="cantidad">Cantidad</label>
+  <input id="cantidad" type="number" min="1" step="1" value="1" required>
+  <div id="resultado"></div>
+  <div class="acciones"><button class="btn btn-primario btn-ancho" type="submit">Registrar salida</button></div>
+</form>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Registrar entrada · StockFácil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="entradas">
+<div class="app">
+<aside class="sidebar">
+<a class="logo" href="panel.html"><span class="logo-mark">▲</span>STOCK<span class="sep">|</span>FÁCIL</a>
+<nav>
+<a href="panel.html">Panel</a>
+<a href="productos.html">Productos</a>
+<a href="entradas.html" class="activo" aria-current="page">Entradas</a>
+<a href="salidas.html">Salidas</a>
+<a href="historial.html">Historial</a>
+</nav>
+<div class="usuario"><strong>Usuario</strong><a href="index.html">Cerrar sesión</a></div>
+</aside>
+<main class="main">
+<h1>Registrar entrada</h1>
+<div class="dos-col">
+  <form class="caja" id="fentrada">
+    <label for="producto">Producto</label>
+    <select id="producto"></select>
+    <label for="cantidad">Cantidad</label>
+    <input id="cantidad" type="number" min="1" step="1" value="1" required>
+    <label for="fecha">Fecha</label>
+    <input id="fecha" type="date">
+    <div id="msg" role="status"></div>
+    <div class="acciones">
+      <button class="btn btn-primario" type="submit">Registrar entrada</button>
+      <button class="btn" type="reset">Cancelar</button>
+    </div>
+  </form>
+  <section class="caja">
+    <h2>Últimas entradas</h2>
+    <ul class="lista" id="ultimas"></ul>
+  </section>
+</div>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

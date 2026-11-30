@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Historial de movimientos · StockFácil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="historial">
+<div class="app">
+<aside class="sidebar">
+<a class="logo" href="panel.html"><span class="logo-mark">▲</span>STOCK<span class="sep">|</span>FÁCIL</a>
+<nav>
+<a href="panel.html">Panel</a>
+<a href="productos.html">Productos</a>
+<a href="entradas.html">Entradas</a>
+<a href="salidas.html">Salidas</a>
+<a href="historial.html" class="activo" aria-current="page">Historial</a>
+</nav>
+<div class="usuario"><strong>Usuario</strong><a href="index.html">Cerrar sesión</a></div>
+</aside>
+<main class="main">
+<h1>Historial de movimientos</h1>
+<div class="chips" role="group" aria-label="Filtros">
+  <button class="chip activo" type="button" data-filtro="todos">Todos</button>
+  <button class="chip" type="button" data-filtro="Entrada">Entradas</button>
+  <button class="chip" type="button" data-filtro="Salida">Salidas</button>
+  <button class="chip" type="button" data-filtro="7">Últimos 7 días</button>
+</div>
+<section class="caja">
+  <div class="tabla-wrap"><table class="tabla">
+    <thead><tr><th>Fecha</th><th>Producto</th><th>Tipo</th><th>Cantidad</th></tr></thead>
+    <tbody id="lista"></tbody>
+  </table></div>
+</section>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

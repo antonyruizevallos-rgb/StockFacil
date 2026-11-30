@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel principal · StockFácil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="panel">
+<div class="app">
+<aside class="sidebar">
+<a class="logo" href="panel.html"><span class="logo-mark">▲</span>STOCK<span class="sep">|</span>FÁCIL</a>
+<nav>
+<a href="panel.html" class="activo" aria-current="page">Panel</a>
+<a href="productos.html">Productos</a>
+<a href="entradas.html">Entradas</a>
+<a href="salidas.html">Salidas</a>
+<a href="historial.html">Historial</a>
+</nav>
+<div class="usuario"><strong>Usuario</strong><a href="index.html">Cerrar sesión</a></div>
+</aside>
+<main class="main">
+<h1>Panel principal</h1>
+<section class="tarjetas">
+  <div class="tarjeta"><p>Total de productos</p><strong id="total">0</strong></div>
+  <div class="tarjeta alerta"><p>Número de productos con stock bajo</p><strong id="bajo">0</strong></div>
+  <div class="tarjeta"><p>Movimientos hoy</p><strong id="hoy">0</strong></div>
+</section>
+<section class="caja">
+  <h2>Alertas de stock bajo</h2>
+  <div class="tabla-wrap"><table class="tabla">
+    <thead><tr><th>Producto</th><th>Stock actual</th><th>Mínimo</th><th>Estado</th></tr></thead>
+    <tbody id="alertas"></tbody>
+  </table></div>
+</section>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
