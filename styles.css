@@ -122,3 +122,17 @@ dialog h2{font-size:1.1rem}
 .pestana{border:0;background:transparent;font:inherit;font-weight:600;font-size:.85rem;color:var(--suave);padding:.65rem .4rem;border-radius:.45rem;cursor:pointer;text-align:center;line-height:1.25}
 .pestana:hover{color:var(--texto)}
 .pestana[aria-selected="true"]{background:var(--blanco);color:var(--texto);box-shadow:0 1px 2px rgba(15,23,42,.12)}
+.login-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.logo-img {
+  max-width: 180px; /* Ajusta este valor según qué tan grande lo quieras */
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
